@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools >= 64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tmux-browse-sandbox"
+version = "0.7.2"
+description = "Docker execution sandbox for tmux-browse agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "itsmygithubacct" }]
+keywords = ["tmux", "docker", "sandbox", "agent"]
+
+# No runtime Python deps — the ``docker`` CLI is the only external
+# requirement and is probed at import via ``docker info``.
+
+[project.urls]
+Homepage = "https://github.com/itsmygithubacct/tmux-browse-sandbox"
+Core = "https://github.com/itsmygithubacct/tmux-browse"
+
+[tool.setuptools.packages.find]
+include = ["sandbox*"]
+exclude = ["tests*"]

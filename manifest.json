@@ -1,0 +1,6 @@
+{
+    "name": "sandbox",
+    "version": "0.7.2",
+    "module": "sandbox",
+    "min_tmux_browse": "0.7.1"
+}
