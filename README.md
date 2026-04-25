@@ -18,17 +18,16 @@ clone.
 
 ## Install
 
-Same mechanism as every other tmux-browse extension:
+Same mechanism as every other tmux-browse extension. From the
+dashboard: **Config → Extensions → Sandbox module → Download
+and enable**. From the shell:
 
 ```bash
-# One-click via the dashboard
-#   Config → Extensions → Sandbox module → Download and enable
-
-# Or headless
 cd tmux-browse
-make install-extension SANDBOX=1    # shorthand; see core Makefile
+python3 -m lib.extensions install sandbox
 
-# Or git-native
+# Or git-native, when manually adding to a checkout that doesn't
+# yet have the catalog entry / submodule in .gitmodules
 git submodule add https://github.com/itsmygithubacct/tmux-browse-sandbox.git extensions/sandbox
 ```
 
